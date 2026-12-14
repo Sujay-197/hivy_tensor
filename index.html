@@ -11,7 +11,7 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="css/tokens.css" />
-    <link rel="stylesheet" href="css/site.css?v=5" />
+    <link rel="stylesheet" href="css/site.css?v=6" />
     <script src="theme.js"></script>
   </head>
   <body>
@@ -30,6 +30,7 @@
       </a>
       <nav class="nav" aria-label="Sections">
         <a href="#fixes">Fixes</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
         <a href="#get">Get Hivy</a>
       </nav>
@@ -231,7 +232,80 @@
         </ol>
       </section>
 
-      <!-- 3. Contact -->
+      <!-- 3. FAQ -->
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-head">
+          <p class="eyebrow">You asked, We answered</p>
+          <h2 class="section-title" id="faq-title">Questions from the beta</h2>
+          <p class="section-lede">Answers to the feedback we've had so far: what Hivy already does, what's coming and what isn't planned.</p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>Can I register for an event without opening it and copying the link?</summary>
+            <p>
+              Yes, from the next update. Every event that's still open for registration gets a Register button right
+              on its card, and it opens the club's form straight away. Today the button is on the event page and in the
+              Upcoming row on Home. Hivy doesn't take registrations itself: you still fill in the club's own form.
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Can I tap an event's venue to see it on the campus map?</summary>
+            <p>
+              Not yet. We're finishing the real campus map first, with every building and floor checked. Once it's in,
+              tapping a venue will open the map at that building and show which floor the event is on.
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>How do I contact my teammates once I'm in a team?</summary>
+            <p>
+              When a poster accepts you in Team Finder, you and the poster see each other's college email and mobile
+              number, if you've added one on your profile. Posters can also add a WhatsApp or Discord group link, which
+              every accepted member sees, so the whole team can talk there. Nobody outside the team ever sees these.
+              There's no chat inside Hivy, so the group link is the place for the team.
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Are hackathons outside Amrita, like AWS or IIT competitions, on Hivy?</summary>
+            <p>
+              Events on Hivy are posted by campus clubs and reviewed before they go live, so most are on campus. However we're
+              also looking at how to add outside competitions that reach students by email (It will have a seperate layout than that of College's). 
+              Meanwhile you can find a team for any project in Team Finder: post a request as a personal project and say which competition it's for.
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Will the map show hostels, classrooms and be to scale?</summary>
+            <p>
+              Maps are sample as of Now, once approval is obtained , scaled maps and subdivisions will be available.
+              The four hostels are already on the map, and every building lists what's on each floor. We're redrawing
+              the map to match the campus more closely, and we'd like to show which class is in which room. Something cool is coming up for sure 😉 
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Finding a teacher in a block with 70+ faculty is slow. Can that be easier?</summary>
+            <p>
+              You can already search the Teachers page by name or subject and filter by building. Grouping teachers by
+              subject inside each building is on our list.
+              Since subject tags are not yet updated we cant currently , We're working on it right now. 
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary>Will Hivy have canteen menus or hall booking?</summary>
+            <p>
+              Not for now. Canteen menus and table availability, and booking halls for club events, need live data
+              from the canteens and the campus office that we don't have yet. We'll keep the idea on file.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 4. Contact -->
       <section class="contact" id="contact" aria-labelledby="contact-title">
         <div class="contact__card">
           <div>
@@ -266,7 +340,7 @@
         </div>
       </section>
 
-      <!-- 4. Links -->
+      <!-- 5. Links -->
       <section class="get" id="get" aria-labelledby="get-title">
         <div class="section-head">
           <p class="eyebrow">30-second access</p>
