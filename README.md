@@ -81,7 +81,7 @@ On Android, if your phone asks, allow your browser to install apps. iPhone app c
 
 ## What's new
 
-**v0.16.18 · One-tap registration.** Register for an event straight from its card or the spotlight on Home, no more copying links. Home also lines up better, and the Upcoming events row scrolls smoothly. [See all releases →](https://github.com/Sujay-197/hivy_tensor/releases)
+**v0.16.18 · One-tap registration.** Register for an event straight from its card, the spotlight on Home or the Upcoming events row, without opening it, no more copying links. Home also lines up better, and the Upcoming events row scrolls smoothly. [See all releases →](https://github.com/Sujay-197/hivy_tensor/releases)
 
 **v0.16.17 · Beta rollout.** Hivy is now in public beta on web and Android, with a new Clubs page, full-screen event covers and photo recaps, and many fixes.
 
