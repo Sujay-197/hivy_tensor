@@ -81,6 +81,8 @@ On Android, if your phone asks, allow your browser to install apps. iPhone app c
 
 ## What's new
 
+**v0.16.20 · A cat for quiet days.** When nothing's on campus today, Home shows a pixel-art cat fishing by the lake, in your theme. Poke it and see what it says. On the web, the Upcoming events scrollbar now lines up with the cards.
+
 **v0.16.19 · Tidier Me screen.** Clubs you follow on the Me screen no longer stretches to the bottom of the screen.
 
 **v0.16.18 · One-tap registration.** Register for an event straight from its card, the spotlight on Home or the Upcoming events row, without opening it, no more copying links. Home also lines up better, and the Upcoming events row scrolls smoothly. [See all releases →](https://github.com/Sujay-197/hivy_tensor/releases)
