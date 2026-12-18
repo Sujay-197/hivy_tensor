@@ -81,7 +81,9 @@ On Android, if your phone asks, allow your browser to install apps. iPhone app c
 
 ## What's new
 
-**v0.17.0 · The academic calendar.** Open Calendar to see the whole 2026-27 year: holidays, your group's class days, timetable swaps, notes and campus events. Dark is now Emerald Dark, the cat peeks out on Home on busy days, and on Android Hivy now updates itself, so this is the last APK you download by hand.
+**v0.17.1 · Opens again on Android.** 0.17.0 closed as soon as it opened on Android. This version fixes it. If 0.17.0 won't open, download this one and install it over the top: you stay signed in, and from then on Hivy updates itself.
+
+**v0.17.0 · The academic calendar.** Open Calendar to see the whole 2026-27 year: holidays, your group's class days, timetable swaps, notes and campus events. Dark is now Emerald Dark, the cat peeks out on Home on busy days, and on Android Hivy now updates itself.
 
 **v0.16.20 · A cat for quiet days.** When nothing's on campus today, Home shows a pixel-art cat fishing by the lake, in your theme. Poke it and see what it says. On the web, the Upcoming events scrollbar now lines up with the cards.
 
