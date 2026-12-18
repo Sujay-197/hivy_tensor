@@ -13,8 +13,16 @@ Each release is tagged with the version shown on the app's sign-in screen. The A
    gh release create v0.16.18 hivy.apk --title "Hivy 0.16.18" --notes "What changed, in a few lines"
    ```
 
-   The newest release becomes "Latest", and the download link serves it automatically.
-3. Update the landing page:
+   The newest release becomes "Latest", and the download link serves it automatically. Tag it with the app's version as `vX.Y.Z` and never as a pre-release: the app only offers releases tagged that way, and only when the version is higher than the one installed.
+3. Attach the update manifest. From the Hivy app repository, with `gh` signed in:
+
+   ```
+   pnpm release:manifest v0.16.18 --dry-run   # check what phones will see
+   pnpm release:manifest v0.16.18
+   ```
+
+   It adds `latest.json` to the release. The Android app reads it from `releases/latest/download/latest.json` to find updates; without it, phones fall back to GitHub's API, which allows only 60 requests an hour per network, so most update checks on campus Wi-Fi would fail.
+4. Update the landing page:
    - add the release at the top of the `timeline` list in `index.html`, and move the `tl--latest` class and the "Latest" tag to it;
    - update the version in the "Download the APK" card;
    - update "What's new" in the README.
